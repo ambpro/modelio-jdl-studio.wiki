@@ -8,4 +8,4 @@
 
 4. **Property Page** : displays the properties of the selected elements of the diagram.
 
-![modelio-jdl-studio-sample](https://forge.modelio.org/attachments/download/22578/jdl%20studio%20sample.png =750x450)
+<img src="https://i.ibb.co/drk63NJ/jdl-studio-sample.png" alt="jdl-studio-sample" border="0" width="800" height="500">

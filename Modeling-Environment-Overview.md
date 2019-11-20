@@ -8,4 +8,6 @@
 
 4. **Property Page** : displays the properties of the selected elements of the diagram.
 
-<img src="https://i.ibb.co/drk63NJ/jdl-studio-sample.png" alt="jdl-studio-sample" border="0" width="800" height="500">
+<img src="https://i.ibb.co/drk63NJ/jdl-studio-sample.png" alt="jdl-studio-sample" border="0" width="800" height="400">
+
+**Figure 1: Modelio JDL Studi overview**
